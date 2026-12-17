@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776569129441",
+    "project_id": "wellio-5a800",
+    "storage_bucket": "wellio-5a800.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776569129441:android:2421262f13acf021dfaaa0",
+        "android_client_info": {
+          "package_name": "com.example.my_first_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCslJIlJ-GWDgMjYnmsa8Ny9NwyEZB4vg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
