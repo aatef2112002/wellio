@@ -38,8 +38,7 @@ class AdminApp extends StatelessWidget {
           }
 
           final user = snapshot.data;
-          final isAdmin =
-              user?.email?.toLowerCase() == 'a.atef2112002@gmail.com';
+          final isAdmin = user?.uid == 'jidBHxrLHgPdaLdGfnud9bBzAvc2';
 
           if (user != null && !isAdmin) {
             return const Scaffold(
